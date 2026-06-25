@@ -1,0 +1,7 @@
+test
+*.o
+*.out
+
+.vscode/
+.idea/
+.DS_Store
